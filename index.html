@@ -125,7 +125,7 @@ const WEEKDAYS = [1, 2, 3, 4, 5];
 // color, en/zh (full names), sEn/sZh (short names for the narrow weekly grid)
 const HABITS = [
   { id: 'test',     color: '#FBE6DE', days: EVERY_DAY, target: 100,  en: 'Daily English Test',      zh: '每日英语测试', sEn: 'Eng. Test',      sZh: '英语测试' },
-  { id: 'listen',   color: '#CCF1D4', days: WEEKDAYS,  target: 30,   en: 'Daily English Listening', zh: '每日英语听力', sEn: 'Listen',         sZh: '英语听力' },
+  { id: 'listen',   color: '#CCF1D4', days: WEEKDAYS,  target: null, en: 'Daily English Listening', zh: '每日英语听力', sEn: 'Listen',         sZh: '英语听力' },
   { id: 'exercise', color: '#F3D7F0', days: EVERY_DAY, target: null, en: 'Exercise 500 kJ',         zh: '运动500KJ',   sEn: 'Exercise 500kJ', sZh: '运动500KJ' },
   { id: 'strength', color: '#6FD3F7', days: EVERY_DAY, target: null, en: 'Resistance Training',     zh: '抗阻训练',     sEn: 'Strength',       sZh: '抗阻训练' },
 ];
@@ -134,7 +134,7 @@ const T = {
   en: {
     daily: 'Daily', weekly: 'Weekly', monthly: 'Monthly', stats: 'Stats', title: 'Habits',
     today: 'Today', hint: 'Tap a habit when done · tap again to undo',
-    allDone: 'All done! 😊', note: 'Note', notePh: 'Why something was missed, or anything else…', saved: 'Saved', restDay: 'rest day today', goalDone: 'target reached 🎉', progress: 'Target', doneDays: 'days done', left: 'to go', reachedOn: 'Target reached on', ongoing: 'Every day · no end date',
+    allDone: 'All done! 😊', note: 'Note', notePh: 'Why something was missed, or anything else…', saved: 'Saved', restDay: 'rest day today', goalDone: 'target reached 🎉', progress: 'Target', doneDays: 'days done', left: 'to go', reachedOn: 'Target reached on', ongoing: 'No end date',
     tapDay: 'Tap a day to open it in Daily view',
     legendDone: 'Completed', offDay: 'Not scheduled (rest day or target reached)', cur: 'Current streak', best: 'Best streak',
     month: 'This month', total: 'Since', days: 'd',
@@ -148,7 +148,7 @@ const T = {
   zh: {
     daily: '日', weekly: '周', monthly: '月', stats: '统计', title: '习惯',
     today: '今天', hint: '完成后点击 · 再点一次取消',
-    allDone: '全部完成！😊', note: '备注', notePh: '未完成的原因，或其他想记录的…', saved: '已保存', restDay: '今天休息', goalDone: '目标已达成 🎉', progress: '目标', doneDays: '天已完成', left: '剩余', reachedOn: '目标达成于', ongoing: '每天 · 无结束日期',
+    allDone: '全部完成！😊', note: '备注', notePh: '未完成的原因，或其他想记录的…', saved: '已保存', restDay: '今天休息', goalDone: '目标已达成 🎉', progress: '目标', doneDays: '天已完成', left: '剩余', reachedOn: '目标达成于', ongoing: '无结束日期',
     tapDay: '点击某一天可在日视图中编辑',
     legendDone: '已完成', offDay: '无需完成（休息日或已达成目标）', cur: '当前连续', best: '最长连续',
     month: '本月', total: '自', days: '天',
